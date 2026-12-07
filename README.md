@@ -42,7 +42,7 @@ Get from clone to running app in a few commands:
 
 ```bash
 git clone https://github.com/vybenetwork/solana-trader-pnl-api.git
-cd solana-wallet-pnl-profit-and-loss-api
+cd solana-trader-pnl-api
 npm install
 cp .env.example .env
 # Edit .env and set VYBE_API_KEY=your_api_key_here
@@ -205,7 +205,7 @@ All Vybe requests use a shared client (`src/api/index.ts`) with timeouts, retrie
 
 ```bash
 git clone https://github.com/vybenetwork/solana-trader-pnl-api.git
-cd solana-wallet-pnl-profit-and-loss-api
+cd solana-trader-pnl-api
 ```
 
 ### 2. Install dependencies
@@ -250,7 +250,7 @@ The console will print a **Cloudflare Tunnel URL** when `cloudflared` starts suc
 ## Project Structure
 
 ```text
-solana-wallet-pnl-profit-and-loss-api/
+solana-trader-pnl-api/
 ├── .env.example           # Copy to .env, fill in VYBE_API_KEY (and optional SOLANA_RPC_URL, PORT, TUNNEL, TRADES_LOG)
 ├── tsconfig.json          # TypeScript config for backend (tsx runs src/server.ts)
 ├── tsconfig.frontend.json # TypeScript config for frontend (builds public/app.js)
