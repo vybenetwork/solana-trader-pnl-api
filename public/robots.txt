@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://solana-trader-pnl-api.vybenetwork.com/sitemap.xml
 # LLM Information: https://solana-trader-pnl-api.vybenetwork.com/llms.txt
-# LLM Full: https://solana-trader-pnl-api.vybenetwork.com/llms-full.txt
