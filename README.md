@@ -12,7 +12,7 @@
 
 **Solana Trader PnL API:** This repository demonstrates how to use the Vybe Solana trader PnL APIs to fetch, explore, and analyze **per-wallet profit and loss (PnL)** together with **related wallets** ranked by realized PnL, including trades, program labels, and token metadata for SPL and Token-2022 activity. It ships as a production-ready Node.js backend and browser UI so you can search wallets (address or partial name via `ilikeFilter`), load wallet-scoped PnL, and browse the related-wallets leaderboard with the same parameters you would send to Vybe. Use this project as a reference implementation or starter kit for building data products such as wallet analytics dashboards, PnL leaderboards, related-wallet discovery, and more.
 
-Try the live demo: [`https://solana-trader-pnl-api.vybenetwork.com`](https://solana-trader-pnl-api.vybenetwork.com?utm_source=trader-pnl-api-readme&utm_medium=referral)
+Try the live demo: [https://solana-trader-pnl-api.vybenetwork.com](https://solana-trader-pnl-api.vybenetwork.com?utm_source=trader-pnl-api-readme&utm_medium=referral)
 
 ![Solana wallet PnL and related wallets demo](screenshots/solana-wallet-pnl-profit-and-loss-api.png)
 
@@ -61,7 +61,7 @@ Then open **http://localhost:3000**, enter a **wallet address or name** (mapped 
 | `TUNNEL`          | No       | Set to `1` to run behind a Cloudflare Tunnel                                | `1`                                       |
 | `TRADES_LOG`      | No       | Set to `1` to append `/api/trades` request lines to `trades-requests.log`   | `0`                                       |
 
-Get your API key at [`https://vybe.fyi/api-pricing`](https://vybe.fyi/api-pricing?utm_source=trader-pnl-api-readme&utm_medium=referral).
+Get your API key at [https://vybe.fyi/api-pricing](https://vybe.fyi/api-pricing?utm_source=trader-pnl-api-readme&utm_medium=referral).
 
 ---
 
